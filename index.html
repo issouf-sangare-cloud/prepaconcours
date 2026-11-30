@@ -218,7 +218,7 @@ const NEWS_BANK=[["Fondamental", "Qui est le Premier ministre du Burkina Faso en
 NEWS_BANK.forEach((b,i)=>{const o=shuf(b.slice(2,6).map((t,k)=>({t,ok:k===0})));rawBaseQuestions.push({id:"BF-L4-"+String(i+1).padStart(4,"0"),categorie:"Actualités",difficulte:b[0],type:"Actualité",question:b[1],options:o.map(x=>x.t),reponse:o.findIndex(x=>x.ok),explication:b[6],src:b[7]||"",srcLabel:b[8]||""});});</script>
 <script id="cc-bank" type="application/json">{
  "version": 1,
- "updated": "2026-11-29T18:05:35.873Z",
+ "updated": "2026-11-30T13:47:11.525Z",
  "questions": [
   {
    "id": "BF-L5-0001",
@@ -5727,6 +5727,690 @@ NEWS_BANK.forEach((b,i)=>{const o=shuf(b.slice(2,6).map((t,k)=>({t,ok:k===0})));
    "explication": "Au Soudan (Khartoum), remportée par l'Égypte.",
    "src": "",
    "srcLabel": ""
+  },
+  {
+   "id": "BF-L6-0228",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Fondamental",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quelle opération nationale le Président du Faso a-t-il lancée le 11 novembre 2026 ?",
+   "options": [
+    "Le recensement général de la population",
+    "La distribution gratuite de semences améliorées",
+    "L'enregistrement de masse à l'identifiant unique électronique",
+    "Une campagne nationale de vaccination"
+   ],
+   "reponse": 2,
+   "explication": "Le 11 novembre 2026, le capitaine Ibrahim Traoré a lancé officiellement l'opération d'enregistrement de masse à l'identifiant unique électronique.",
+   "src": "https://burkina24.com/2026/11/16/retour-sur-actu-les-faits-marquants-de-la-semaine-du-9-au-15-novembre-2026-au-burkina-faso/",
+   "srcLabel": "Burkina24 – Faits marquants du 9 au 15 novembre 2026"
+  },
+  {
+   "id": "BF-L6-0229",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Fondamental",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quelle ville a accueilli le Conseil des ministres de l'AES les 11 et 12 novembre 2026 ?",
+   "options": [
+    "Ouagadougou",
+    "Bamako",
+    "Niamey",
+    "Bobo-Dioulasso"
+   ],
+   "reponse": 0,
+   "explication": "Pendant 48 heures, ministres et experts du Burkina Faso, du Mali et du Niger y ont évalué la mise en œuvre de la feuille de route de l'An II de la Confédération.",
+   "src": "https://burkina24.com/2026/11/16/retour-sur-actu-les-faits-marquants-de-la-semaine-du-9-au-15-novembre-2026-au-burkina-faso/",
+   "srcLabel": "Burkina24 – Faits marquants du 9 au 15 novembre 2026"
+  },
+  {
+   "id": "BF-L6-0230",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Fondamental",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quels pays forment la Confédération des États du Sahel (AES) ?",
+   "options": [
+    "Le Burkina Faso, le Mali et la Guinée",
+    "Le Burkina Faso, le Niger et le Tchad",
+    "Le Mali, le Niger et la Mauritanie",
+    "Le Burkina Faso, le Mali et le Niger"
+   ],
+   "reponse": 3,
+   "explication": "L'AES regroupe le Burkina Faso, le Mali et le Niger.",
+   "src": "https://burkina24.com/2026/11/16/retour-sur-actu-les-faits-marquants-de-la-semaine-du-9-au-15-novembre-2026-au-burkina-faso/",
+   "srcLabel": "Burkina24 – Faits marquants du 9 au 15 novembre 2026"
+  },
+  {
+   "id": "BF-L6-0231",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quels sont les trois piliers de la Confédération AES évalués lors du Conseil des ministres de novembre 2026 ?",
+   "options": [
+    "Agriculture, mines, énergie",
+    "Défense et sécurité, diplomatie, développement",
+    "Justice, éducation, santé",
+    "Commerce, transport, culture"
+   ],
+   "reponse": 1,
+   "explication": "Le Conseil des ministres de l'AES a passé en revue les réalisations et perspectives autour de ces trois piliers.",
+   "src": "https://burkina24.com/2026/11/16/retour-sur-actu-les-faits-marquants-de-la-semaine-du-9-au-15-novembre-2026-au-burkina-faso/",
+   "srcLabel": "Burkina24 – Faits marquants du 9 au 15 novembre 2026"
+  },
+  {
+   "id": "BF-L6-0232",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Le 27 novembre 2026, les pays de l'AES ont validé une convention de coopération dans quels domaines ?",
+   "options": [
+    "L'énergie et les mines",
+    "Le numérique et la poste",
+    "La santé et l'éducation",
+    "L'agriculture et l'élevage"
+   ],
+   "reponse": 1,
+   "explication": "Cette convention a été validée en marge de la Semaine du numérique, ouverte à Ouagadougou le 24 novembre 2026, où les trois pays ont aussi examiné la mutualisation de leurs infrastructures numériques.",
+   "src": "https://burkina24.com/",
+   "srcLabel": "Burkina24"
+  },
+  {
+   "id": "BF-L6-0233",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Faso SANU, société publique créée par décret le 5 novembre 2026, intervient dans quel secteur ?",
+   "options": [
+    "Le coton",
+    "L'élevage",
+    "Le transport ferroviaire",
+    "L'or artisanal"
+   ],
+   "reponse": 3,
+   "explication": "Faso SANU doit intervenir dans la réorganisation des sites aurifères artisanaux illégaux ou conflictuels.",
+   "src": "https://beninwebtv.com/pays/afrique/afrique-de-louest/burkina-faso/",
+   "srcLabel": "Benin Web TV – Burkina Faso"
+  },
+  {
+   "id": "BF-L6-0234",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Avancé",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Qui détient à parts égales le capital de la société publique Faso SANU ?",
+   "options": [
+    "La SONASP et le Trésor public",
+    "La SOPAMIB et l'ONEA",
+    "La SONABEL et le Trésor public",
+    "La SOFITEX et la SONATUR"
+   ],
+   "reponse": 0,
+   "explication": "Annoncé le 20 novembre 2026 : la société est détenue à parts égales par la SONASP et le Trésor.",
+   "src": "https://beninwebtv.com/pays/afrique/afrique-de-louest/burkina-faso/",
+   "srcLabel": "Benin Web TV – Burkina Faso"
+  },
+  {
+   "id": "BF-L6-0235",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Fondamental",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Où le président Ibrahim Traoré a-t-il inauguré l'Académie technologique du Faso, le 23 novembre 2026 ?",
+   "options": [
+    "À Bobo-Dioulasso",
+    "À Koudougou",
+    "À Pabré, près de Ouagadougou",
+    "À Dori"
+   ],
+   "reponse": 2,
+   "explication": "L'inauguration est intervenue onze mois après le début de la construction.",
+   "src": "https://afreeque.com/fr/news/pays/burkina-faso",
+   "srcLabel": "Afreeque – Actualités Burkina Faso (Lefaso.net, Sidwaya)"
+  },
+  {
+   "id": "BF-L6-0236",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Après combien d'années d'interruption la célébration officielle du 11-Décembre revient-elle en 2026 ?",
+   "options": [
+    "Deux ans",
+    "Trois ans",
+    "Cinq ans",
+    "Dix ans"
+   ],
+   "reponse": 2,
+   "explication": "Après cinq années d'absence de célébration officielle, le Burkina Faso reprend la commémoration nationale de son accession à la souveraineté le 11 décembre 2026.",
+   "src": "https://afrikinfos-mali.com/2026/11/24/burkina-faso-apres-cinq-ans-dinterruption-le-11-decembre-fait-son-grand-retour/",
+   "srcLabel": "Afrikinfos-Mali – Le 11-Décembre fait son grand retour"
+  },
+  {
+   "id": "BF-L6-0237",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Avancé",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Qui préside le Comité national d'organisation (CNO) du 11-Décembre 2026 ?",
+   "options": [
+    "Le Général de Brigade Théophile Nikiéma",
+    "Le ministre Karamoko Jean Marie Traoré",
+    "Le ministre Aboubakar Nacanabo",
+    "Le Dr Robert Kargougou"
+   ],
+   "reponse": 0,
+   "explication": "Le Général de Brigade Théophile Nikiéma a présenté les grandes lignes de cette édition le 23 novembre 2026 à Ouagadougou.",
+   "src": "https://afrikinfos-mali.com/2026/11/24/burkina-faso-apres-cinq-ans-dinterruption-le-11-decembre-fait-son-grand-retour/",
+   "srcLabel": "Afrikinfos-Mali – Le 11-Décembre fait son grand retour"
+  },
+  {
+   "id": "BF-L6-0238",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Fondamental",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Dans quelle ville est arrivé, le 18 novembre 2026, le dernier convoi de Burkinabè expulsés de Guinée ?",
+   "options": [
+    "Ouagadougou",
+    "Fada N'Gourma",
+    "Ouahigouya",
+    "Bobo-Dioulasso"
+   ],
+   "reponse": 3,
+   "explication": "Ce convoi d'environ 1 200 personnes a mis fin à la phase de rapatriement, selon Sidwaya.",
+   "src": "https://afreeque.com/fr/news/pays/burkina-faso",
+   "srcLabel": "Afreeque – Actualités Burkina Faso (Lefaso.net, Sidwaya)"
+  },
+  {
+   "id": "BF-L6-0239",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Avancé",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Au 17 novembre 2026, environ combien de personnes touchées par les événements en Guinée avaient été accueillies et accompagnées par le Burkina Faso ?",
+   "options": [
+    "Environ 7 000",
+    "Plus de 70 000",
+    "Environ 20 000",
+    "Plus de 700 000"
+   ],
+   "reponse": 1,
+   "explication": "Le chiffre était de 70 126 personnes au 17 novembre 2026, selon Lefaso.net.",
+   "src": "https://afreeque.com/fr/news/pays/burkina-faso",
+   "srcLabel": "Afreeque – Actualités Burkina Faso (Lefaso.net, Sidwaya)"
+  },
+  {
+   "id": "BF-L6-0240",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quel axe est au cœur du 7e Forum international sino-burkinabè, ouvert le 26 novembre 2026 ?",
+   "options": [
+    "L'armement et la défense",
+    "La culture et les échanges humains",
+    "Les exportations de coton",
+    "La construction d'autoroutes"
+   ],
+   "reponse": 1,
+   "explication": "La 7e édition du Forum international sino-burkinabè s'est ouverte le 26 novembre 2026 à Ouagadougou.",
+   "src": "https://burkina24.com/",
+   "srcLabel": "Burkina24"
+  },
+  {
+   "id": "BF-L6-0241",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Avancé",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Qui est le ministre burkinabè des Affaires étrangères ayant reçu en audience la représentante du Canada le 23 novembre 2026 ?",
+   "options": [
+    "Aboubakar Nacanabo",
+    "Robert Lucien Jean-Claude Kargougou",
+    "Théophile Nikiéma",
+    "Karamoko Jean Marie Traoré"
+   ],
+   "reponse": 3,
+   "explication": "Ouagadougou et Ottawa y ont exploré de nouvelles pistes de coopération.",
+   "src": "https://burkina24.com/",
+   "srcLabel": "Burkina24"
+  },
+  {
+   "id": "BF-L6-0242",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Avancé",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Qui est le ministre burkinabè de l'Économie et des Finances en novembre 2026 ?",
+   "options": [
+    "Aboubakar Nacanabo",
+    "Karamoko Jean Marie Traoré",
+    "Robert Kargougou",
+    "Théophile Nikiéma"
+   ],
+   "reponse": 0,
+   "explication": "Aboubakar Nacanabo est le ministre de l'Économie et des Finances ; il était cité lors de la remise de diplômes à 261 professionnels de l'assurance.",
+   "src": "https://beninwebtv.com/pays/afrique/afrique-de-louest/burkina-faso/",
+   "srcLabel": "Benin Web TV – Burkina Faso"
+  },
+  {
+   "id": "BF-L6-0243",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Avancé",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Qui est le ministre burkinabè de la Santé ayant inspecté l'état d'avancement de travaux le 10 novembre 2026 ?",
+   "options": [
+    "Aboubakar Nacanabo",
+    "Karamoko Jean Marie Traoré",
+    "Le Dr Robert Lucien Jean-Claude Kargougou",
+    "Théophile Nikiéma"
+   ],
+   "reponse": 2,
+   "explication": "Le ministre a effectué une inspection de plus de trois heures.",
+   "src": "https://burkina24.com/2026/11/16/retour-sur-actu-les-faits-marquants-de-la-semaine-du-9-au-15-novembre-2026-au-burkina-faso/",
+   "srcLabel": "Burkina24 – Faits marquants du 9 au 15 novembre 2026"
+  },
+  {
+   "id": "BF-L6-0244",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quel budget prévisionnel a été adopté par la loi de finances 2026 du Burkina Faso ?",
+   "options": [
+    "2 987 milliards de francs CFA",
+    "3 902 milliards de francs CFA",
+    "3 431 milliards de francs CFA",
+    "4 150 milliards de francs CFA"
+   ],
+   "reponse": 2,
+   "explication": "La loi de finances 2026 a été adoptée fin décembre 2025 avec un budget prévisionnel de 3 431 milliards FCFA.",
+   "src": "https://fr.allafrica.com/list/aans/post/af/pubkey/publisher:editorial:00010327.html?page=14",
+   "srcLabel": "AllAfrica / Sidwaya – 30 décembre 2025"
+  },
+  {
+   "id": "BF-L6-0245",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quel coût du pèlerinage du Hadj 2026 a été fixé au Burkina Faso ?",
+   "options": [
+    "3 285 000 francs CFA",
+    "2 985 000 francs CFA",
+    "3 585 000 francs CFA",
+    "3 885 000 francs CFA"
+   ],
+   "reponse": 0,
+   "explication": "Le coût du pèlerinage 2026 a été fixé à 3 285 000 francs CFA.",
+   "src": "https://fr.allafrica.com/list/aans/post/af/pubkey/publisher:editorial:00010327.html?page=14",
+   "srcLabel": "AllAfrica / Sidwaya – 30 décembre 2025"
+  },
+  {
+   "id": "BF-L6-0246",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quelle décision le gouvernement militaire burkinabè a-t-il prise en janvier 2026 à l'égard des partis politiques ?",
+   "options": [
+    "Leur financement public accru",
+    "Leur fusion en un parti unique",
+    "La tenue de primaires obligatoires",
+    "Leur dissolution"
+   ],
+   "reponse": 3,
+   "explication": "Le 29 janvier 2026, les autorités ont annoncé la dissolution des partis politiques (information rapportée par Reuters).",
+   "src": "https://en.wikipedia.org/wiki/2026_in_Burkina_Faso",
+   "srcLabel": "Wikipédia – 2026 in Burkina Faso (Reuters)"
+  },
+  {
+   "id": "BF-L6-0247",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quelle vallée du Burkina Faso bénéficiera de plus de 2,5 milliards de FCFA pour réparer ses stations de pompage d'irrigation (novembre 2026) ?",
+   "options": [
+    "La vallée du Kou",
+    "La vallée du Sourou",
+    "La vallée du Nakambé",
+    "La vallée de la Comoé"
+   ],
+   "reponse": 1,
+   "explication": "Le projet vise à relancer l'irrigation, notamment pour la riziculture, dans la région du Mouhoun.",
+   "src": "https://beninwebtv.com/pays/afrique/afrique-de-louest/burkina-faso/",
+   "srcLabel": "Benin Web TV – Burkina Faso"
+  },
+  {
+   "id": "BF-L6-0248",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Fondamental",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "L'usine de textile « souveraine » inaugurée à Bobo-Dioulasso en septembre 2026 transforme quelle matière première ?",
+   "options": [
+    "Le karité",
+    "La fibre de coton",
+    "Le sésame",
+    "L'anacarde"
+   ],
+   "reponse": 1,
+   "explication": "Elle est dédiée à la transformation intégrale de la fibre blanche, c'est-à-dire le coton.",
+   "src": "https://www.afrique-sur7.fr/category/ouaga",
+   "srcLabel": "Afrique-Sur7 – Ouaga"
+  },
+  {
+   "id": "BF-L6-0249",
+   "categorie": "Actualité Burkina Faso",
+   "difficulte": "Avancé",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Sur quel sujet a porté la 8e session du comité technique conjoint Burkina-Mali, ouverte le 18 novembre 2026 à Bobo-Dioulasso ?",
+   "options": [
+    "La sécurité frontalière",
+    "L'exploitation minière",
+    "Le commerce du bétail",
+    "La gestion intégrée de l'eau"
+   ],
+   "reponse": 3,
+   "explication": "La session s'est tenue pendant deux jours à Bobo-Dioulasso.",
+   "src": "https://afreeque.com/fr/news/pays/burkina-faso",
+   "srcLabel": "Afreeque – Actualités Burkina Faso (Lefaso.net, Sidwaya)"
+  },
+  {
+   "id": "BF-L6-0251",
+   "categorie": "Actualité internationale",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quelle sélection l'Espagne a-t-elle battue en finale de la Coupe du monde 2026 ?",
+   "options": [
+    "La France",
+    "Le Maroc",
+    "L'Argentine",
+    "L'Angleterre"
+   ],
+   "reponse": 2,
+   "explication": "L'Albiceleste, championne du monde en titre, a perdu sa deuxième finale depuis 2014.",
+   "src": "https://lepetitjournal.com/berlin/actualites/coupe-monde-sacre-espagne-bilan-demi-teinte-france-449391",
+   "srcLabel": "lepetitjournal.com – Espagne sacrée Coupe du monde 2026"
+  },
+  {
+   "id": "BF-L6-0252",
+   "categorie": "Actualité internationale",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Dans quel stade s'est jouée la finale de la Coupe du monde 2026, le 19 juillet ?",
+   "options": [
+    "L'Estadio Azteca",
+    "Le Rose Bowl",
+    "Le MetLife Stadium",
+    "Le BMO Field"
+   ],
+   "reponse": 2,
+   "explication": "La finale s'est disputée au MetLife Stadium, dans la région de New York – New Jersey.",
+   "src": "https://www.cnews.fr/sport/2026-06-24/coupe-du-monde-2026-donald-trump-remettra-le-trophee-au-vainqueur-avec-le",
+   "srcLabel": "CNews – Finale du 19 juillet 2026 au MetLife Stadium"
+  },
+  {
+   "id": "BF-L6-0253",
+   "categorie": "Actualité internationale",
+   "difficulte": "Fondamental",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quels pays ont co-organisé la Coupe du monde de football 2026 ?",
+   "options": [
+    "Les États-Unis, le Canada et le Mexique",
+    "Les États-Unis et le Mexique seulement",
+    "Le Canada et le Brésil",
+    "Les États-Unis, le Mexique et Cuba"
+   ],
+   "reponse": 0,
+   "explication": "C'est la première Coupe du monde organisée par trois pays, avec 48 équipes.",
+   "src": "https://www.cnews.fr/sport/2026-06-24/coupe-du-monde-2026-donald-trump-remettra-le-trophee-au-vainqueur-avec-le",
+   "srcLabel": "CNews – Finale du 19 juillet 2026 au MetLife Stadium"
+  },
+  {
+   "id": "BF-L6-0254",
+   "categorie": "Actualité internationale",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quelle sélection africaine a atteint les quarts de finale de la Coupe du monde 2026 ?",
+   "options": [
+    "Le Sénégal",
+    "L'Égypte",
+    "L'Algérie",
+    "Le Maroc"
+   ],
+   "reponse": 3,
+   "explication": "Les Lions de l'Atlas ont atteint les quarts de finale pour la deuxième Coupe du monde de suite, après avoir éliminé le Canada en huitièmes.",
+   "src": "https://www.lematin.ch/story/coupe-du-monde-2026-le-maroc-atteint-les-quarts-de-finale-pour-la-2e-fois-de-suite-103596756",
+   "srcLabel": "Le Matin – Le Maroc en quarts de finale"
+  },
+  {
+   "id": "BF-L6-0255",
+   "categorie": "Actualité internationale",
+   "difficulte": "Fondamental",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Qui a été officiellement reconnu vainqueur de la CAN 2025 (organisée au Maroc) ?",
+   "options": [
+    "Le Maroc",
+    "Le Sénégal",
+    "L'Égypte",
+    "Le Nigeria"
+   ],
+   "reponse": 1,
+   "explication": "Le TAS a rétabli le Sénégal comme vainqueur le 24 novembre 2026, confirmant sa victoire 1-0 sur le terrain.",
+   "src": "https://fr.allafrica.com/stories/202611240668.html",
+   "srcLabel": "AllAfrica – Le TAS rétablit le Sénégal (CAN 2025)"
+  },
+  {
+   "id": "BF-L6-0256",
+   "categorie": "Actualité internationale",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quelle institution a rétabli le Sénégal dans son titre de champion d'Afrique 2025 le 24 novembre 2026 ?",
+   "options": [
+    "La FIFA",
+    "Le Tribunal arbitral du sport (TAS)",
+    "La Cour de justice de l'Union africaine",
+    "Le Comité international olympique"
+   ],
+   "reponse": 1,
+   "explication": "Le TAS, basé à Lausanne, a annulé la décision du jury d'appel de la CAF qui avait attribué le titre au Maroc.",
+   "src": "https://fr.allafrica.com/stories/202611240668.html",
+   "srcLabel": "AllAfrica – Le TAS rétablit le Sénégal (CAN 2025)"
+  },
+  {
+   "id": "BF-L6-0257",
+   "categorie": "Actualité internationale",
+   "difficulte": "Avancé",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quel score la CAF avait-elle attribué au Maroc en mars 2026 en déclarant le Sénégal forfait ?",
+   "options": [
+    "1-0",
+    "2-0",
+    "2-1",
+    "3-0"
+   ],
+   "reponse": 3,
+   "explication": "Le 17 mars 2026, le jury d'appel de la CAF avait déclaré le Sénégal perdant par forfait après les incidents de la finale ; le TAS a ensuite rétabli le score du terrain, 1-0.",
+   "src": "https://www.cnews.fr/sport/2026-03-17/football-le-titre-retire-au-senegal-par-la-caf-le-maroc-declare-vainqueur-de-la",
+   "srcLabel": "CNews – La CAF déclare le Maroc vainqueur"
+  },
+  {
+   "id": "BF-L6-0258",
+   "categorie": "Actualité internationale",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Dans quelle ville s'est jouée la finale de la CAN 2025, remportée 1-0 après prolongation par le Sénégal le 18 janvier 2026 ?",
+   "options": [
+    "Rabat",
+    "Casablanca",
+    "Marrakech",
+    "Tanger"
+   ],
+   "reponse": 0,
+   "explication": "La finale opposait le Sénégal au Maroc, pays hôte, au stade Prince Moulay Abdellah de Rabat.",
+   "src": "https://www.europe1.fr/node/880764",
+   "srcLabel": "Europe 1 – Sénégal-Maroc, finale de la CAN"
+  },
+  {
+   "id": "BF-L6-0259",
+   "categorie": "Actualité internationale",
+   "difficulte": "Fondamental",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Dans quel pays s'est tenue la COP31 sur le climat en novembre 2026 ?",
+   "options": [
+    "Le Brésil (Belém)",
+    "L'Égypte (Charm el-Cheikh)",
+    "La Turquie (Antalya)",
+    "Les Émirats arabes unis (Dubaï)"
+   ],
+   "reponse": 2,
+   "explication": "La COP31 s'est tenue à Antalya, en Turquie. La COP30, elle, avait eu lieu à Belém, au Brésil.",
+   "src": "https://www.letemps.ch/monde/la-cop31-a-antalya-se-solde-par-un-echec-retentissant-faute-d-accord-sur-l-abandon-des-energies-fossiles",
+   "srcLabel": "Le Temps – La COP31 à Antalya se solde par un échec"
+  },
+  {
+   "id": "BF-L6-0260",
+   "categorie": "Actualité internationale",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Comment s'est terminée la COP31 d'Antalya, le 22 novembre 2026 ?",
+   "options": [
+    "Par un accord historique sur la sortie des énergies fossiles",
+    "Par la création d'un fonds mondial de 1 000 milliards de dollars",
+    "Sans accord final, faute de consensus sur les énergies fossiles",
+    "Par son annulation à mi-parcours"
+   ],
+   "reponse": 2,
+   "explication": "Les négociations, prolongées de plus de 40 heures, se sont achevées sans accord final.",
+   "src": "https://www.letemps.ch/monde/la-cop31-a-antalya-se-solde-par-un-echec-retentissant-faute-d-accord-sur-l-abandon-des-energies-fossiles",
+   "srcLabel": "Le Temps – La COP31 à Antalya se solde par un échec"
+  },
+  {
+   "id": "BF-L6-0261",
+   "categorie": "Actualité internationale",
+   "difficulte": "Avancé",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Qui présidait la COP31 à Antalya ?",
+   "options": [
+    "Murat Kurum, ministre turc de l'Environnement",
+    "Recep Tayyip Erdoğan",
+    "Ahmet Davutoğlu",
+    "Mevlüt Çavuşoğlu"
+   ],
+   "reponse": 0,
+   "explication": "Murat Kurum est ministre turc de l'Environnement, de l'Urbanisation et du Changement climatique.",
+   "src": "https://www.letemps.ch/monde/la-cop31-en-turquie-menace-de-s-achever-sans-accord-les-energies-fossiles-toujours-absentes-du-projet-de-texte",
+   "srcLabel": "Le Temps (AFP) – COP31 : Murat Kurum"
+  },
+  {
+   "id": "BF-L6-0262",
+   "categorie": "Actualité internationale",
+   "difficulte": "Intermédiaire",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Qui a reçu le prix Nobel de la paix 2026, annoncé le 9 octobre ?",
+   "options": [
+    "María Corina Machado",
+    "Narges Mohammadi",
+    "Donald Trump",
+    "Navanethem Pillay"
+   ],
+   "reponse": 3,
+   "explication": "La juriste sud-africaine Navi Pillay est récompensée pour ses efforts en faveur de la paix et du droit international.",
+   "src": "https://www.nobelprize.org/prizes/peace/2026/summary/",
+   "srcLabel": "NobelPrize.org – Prix Nobel de la paix 2026"
+  },
+  {
+   "id": "BF-L6-0263",
+   "categorie": "Actualité internationale",
+   "difficulte": "Avancé",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quelle personnalité avait reçu le prix Nobel de la paix 2025 ?",
+   "options": [
+    "Navanethem Pillay",
+    "María Corina Machado, cheffe de l'opposition vénézuélienne",
+    "Narges Mohammadi",
+    "Abiy Ahmed"
+   ],
+   "reponse": 1,
+   "explication": "Le prix 2025 est allé à María Corina Machado ; le prix 2026 à la Sud-Africaine Navanethem Pillay.",
+   "src": "https://www.lematin.ch/story/nobel-de-la-paix-vexe-trump-parle-de-decision-honteuse-et-embarrassante-103647397",
+   "srcLabel": "Le Matin – Nobel de la paix 2026"
+  },
+  {
+   "id": "BF-L6-0264",
+   "categorie": "Actualité internationale",
+   "difficulte": "Avancé",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Pour quels travaux Francis Halzen a-t-il reçu le prix Nobel de physique 2026 ?",
+   "options": [
+    "La découverte du boson de Higgs",
+    "Ses recherches sur les neutrinos, détectés dans les profondeurs de l'Antarctique",
+    "Les ondes gravitationnelles",
+    "La première image d'un trou noir"
+   ],
+   "reponse": 1,
+   "explication": "Ses travaux ont ouvert, selon le comité Nobel, un nouveau type d'astronomie.",
+   "src": "https://www.watson.ch/fr/international/sciences/152695318-voici-le-laureat-du-prix-nobel-de-physique",
+   "srcLabel": "Watson – Nobel de physique 2026"
+  },
+  {
+   "id": "BF-L6-0265",
+   "categorie": "Actualité internationale",
+   "difficulte": "Fondamental",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quel pays accueille la Coupe du monde U17 de football du 19 novembre au 13 décembre 2026 ?",
+   "options": [
+    "Le Maroc",
+    "Le Brésil",
+    "L'Indonésie",
+    "Le Qatar"
+   ],
+   "reponse": 3,
+   "explication": "Dix nations africaines participent à cette édition organisée à Doha.",
+   "src": "https://www.afrik.com/mondial-u17-2026-dix-nations-africaines-a-l-assaut-du-titre-mondial",
+   "srcLabel": "Afrik.com – Mondial U17 2026"
+  },
+  {
+   "id": "BF-L6-0266",
+   "categorie": "Actualité internationale",
+   "difficulte": "Avancé",
+   "niveau": "Tous niveaux",
+   "type": "QCM",
+   "question": "Quelle sélection africaine a été la première qualifiée pour les seizièmes de finale du Mondial U17 2026, après sa victoire 2-1 sur la Belgique ?",
+   "options": [
+    "Le Mali",
+    "Le Sénégal",
+    "La Côte d'Ivoire",
+    "Le Maroc"
+   ],
+   "reponse": 0,
+   "explication": "Les Aiglonnets maliens se sont qualifiés le 23 novembre 2026, à l'issue de leur deuxième match de groupe.",
+   "src": "https://www.leral.net/Mondial-U17-le-Mali-devient-la-premiere-selection-africaine-qualifiee-pour-les-seiziemes-de-finale_a412126.html",
+   "srcLabel": "Le Ral – Mondial U17 2026"
   }
  ],
  "hidden": []
