@@ -52,4 +52,12 @@ if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)b.hidd
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e});
 addEventListener('appinstalled',()=>{b.hidden=true;h.hidden=true});
 b.onclick=async()=>{if(ask){ask.prompt();await ask.userChoice;ask=null}else h.hidden=false};
-if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js');</script></body></html>
+if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js');</script><div id="invite" hidden style="position:fixed;left:12px;right:12px;bottom:12px;max-width:536px;margin:auto;z-index:20;background:#1b2447;border:2px solid #ffd23f;border-radius:20px;padding:16px;box-shadow:0 12px 40px #000a"><div style="display:flex;gap:12px;align-items:center"><img src="icon.svg" alt="" width="52" height="52" style="border-radius:12px"><div><b>Installez Cap Concours BF</b><br><small>Ouvrez-la en un geste depuis votre écran d’accueil.</small></div></div><p id="ihelp" role="status" hidden></p><button id="iyes" class="go">Installer l’application</button><button id="ino" style="margin:0">Plus tard</button></div>
+<script>(()=>{const v=document.getElementById('invite'),t=document.getElementById('ihelp'),get=()=>{try{return localStorage.getItem('ccInst')}catch{return null}},put=x=>{try{x?localStorage.setItem('ccInst','1'):localStorage.removeItem('ccInst')}catch{}};
+let later=false;const alone=matchMedia('(display-mode: standalone)').matches||navigator.standalone,show=()=>{v.hidden=alone||later||!!get()};
+if(alone)put(true);
+addEventListener('beforeinstallprompt',()=>{put(false);show()});
+addEventListener('appinstalled',()=>{put(true);v.hidden=true});
+document.getElementById('ino').onclick=()=>{later=true;v.hidden=true};
+document.getElementById('iyes').onclick=async()=>{if(ask){const p=ask;ask=null;p.prompt();await p.userChoice;v.hidden=true}else{t.hidden=false;t.textContent=/iphone|ipad/i.test(navigator.userAgent)?'Dans Safari : touchez Partager, puis « Sur l’écran d’accueil ».':'Ouvrez cette page dans Chrome, puis menu ⋮ et « Installer l’application ». Si elle est déjà installée, touchez « Plus tard ».'}};
+setTimeout(show,1500)})();</script></body></html>
