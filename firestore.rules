@@ -17,6 +17,7 @@ service cloud.firestore {
     function current() { return exists(me('sessions')) && get(me('sessions')).data.at == request.auth.token.auth_time; }
     match /bank/{id} { allow read: if isAdmin() || premium(); allow write: if isAdmin(); }
     match /freebank/{id} { allow read: if isAdmin() || trial() || premium(); allow write: if isAdmin(); }
+    match /alias/{p} { allow get: if true; allow write: if isAdmin(); }
     match /audit/{id} { allow read, create: if isAdmin(); }
     match /publicSettings/{d} { allow read: if true; allow write: if isAdmin(); }
     match /subscriptionRequests/{id} {
