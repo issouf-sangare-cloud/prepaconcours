@@ -1,4 +1,23 @@
 {
-  "firestore": { "rules": "firestore.rules" },
-  "hosting": { "public": ".", "ignore": ["firebase.json", "firestore.rules", "README-INSTALLATION.md", "functions/**", ".git/**"] }
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "firestore.rules",
+      "functions/**",
+      "scripts/**",
+      "README*",
+      ".*",
+      "node_modules/**"
+    ]
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default"
+    }
+  ]
 }
