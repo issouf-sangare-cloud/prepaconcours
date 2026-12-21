@@ -1,2 +1,2 @@
-self.addEventListener('install',e=>e.waitUntil(caches.open('cc4').then(c=>c.add('./')).then(()=>skipWaiting())));
+self.addEventListener('install',e=>e.waitUntil(caches.open('cc6').then(c=>c.add('./')).then(()=>skipWaiting())));
 self.addEventListener('fetch',e=>{if(e.request.mode==='navigate')e.respondWith(fetch(e.request).catch(()=>caches.match('./')))});

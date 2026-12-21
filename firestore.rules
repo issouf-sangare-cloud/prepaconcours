@@ -15,6 +15,11 @@ service cloud.firestore {
       allow update: if request.auth.uid == uid && request.resource.data.at == request.auth.token.auth_time && request.resource.data.at >= resource.data.at;
     }
     function current() { return exists(me('sessions')) && get(me('sessions')).data.at == request.auth.token.auth_time; }
+    match /presence/{uid} {
+      allow create, update: if request.auth != null && request.auth.uid == uid && request.resource.data.keys().hasOnly(['at']) && request.resource.data.at == request.time;
+      allow delete: if request.auth != null && request.auth.uid == uid;
+      allow read: if isAdmin();
+    }
     match /bank/{id} { allow read: if isAdmin() || premium(); allow write: if isAdmin(); }
     match /freebank/{id} { allow read: if isAdmin() || trial() || premium(); allow write: if isAdmin(); }
     match /alias/{p} { allow get: if true; allow write: if isAdmin(); }
