@@ -5,6 +5,18 @@ service cloud.firestore {
     match /admins/{uid} {
       allow create: if request.auth != null && request.auth.uid == uid && request.auth.token.email == 'admin@capconcours.app' && request.resource.data.code == '1535C03784';
     }
+    function me(c) { return /databases/$(database)/documents/$(c)/$(request.auth.uid); }
+    function premium() { return request.auth != null && current() && exists(me('users')) && get(me('users')).data.active && request.time.toMillis() < get(me('users')).data.exp; }
+    function days() { return exists(/databases/$(database)/documents/publicSettings/app) ? get(/databases/$(database)/documents/publicSettings/app).data.free.days : 7; }
+    function trial() { return request.auth != null && current() && exists(me('trials')) && (days() == 0 || request.time < get(me('trials')).data.start + duration.value(int(days()), 'd')); }
+    match /trials/{uid} { allow read: if isAdmin() || (request.auth != null && request.auth.uid == uid); allow write: if isAdmin(); }
+    match /sessions/{uid} {
+      allow create: if request.auth.uid == uid && request.resource.data.at == request.auth.token.auth_time;
+      allow update: if request.auth.uid == uid && request.resource.data.at == request.auth.token.auth_time && request.resource.data.at >= resource.data.at;
+    }
+    function current() { return exists(me('sessions')) && get(me('sessions')).data.at == request.auth.token.auth_time; }
+    match /bank/{id} { allow read: if isAdmin() || premium(); allow write: if isAdmin(); }
+    match /freebank/{id} { allow read: if isAdmin() || trial() || premium(); allow write: if isAdmin(); }
     match /audit/{id} { allow read, create: if isAdmin(); }
     match /publicSettings/{d} { allow read: if true; allow write: if isAdmin(); }
     match /subscriptionRequests/{id} {
