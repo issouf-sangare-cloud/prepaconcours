@@ -1,13 +1,20 @@
 rules_version = '2';
 service cloud.firestore {
- match /databases/{database}/documents {
-  function signed(){return request.auth != null;}
-  function isAdmin(){return signed() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)) && get(/databases/$(database)/documents/admins/$(request.auth.uid)).data.enabled == true;}
-  match /publicSettings/{id} { allow read: if true; allow write: if isAdmin(); }
-  match /admins/{uid} { allow read: if signed() && request.auth.uid == uid; allow write: if false; }
-  match /subscriptionRequests/{id} { allow create: if request.resource.data.keys().hasAll(['fullName','phone','offerId','offerName','amount','transactionReference','status','createdAt']) && request.resource.data.status == 'pending'; allow read, update, delete: if isAdmin(); }
-  match /premiumAccess/{code} { allow read: if true; allow write: if false; }
-  match /questions/{id} { allow read: if true; allow write: if isAdmin(); }
-  match /users/{uid} { allow read: if signed() && request.auth.uid == uid || isAdmin(); allow write: if isAdmin(); }
- }
+  match /databases/{database}/documents {
+    function isAdmin() { return request.auth != null && exists(/databases/$(database)/documents/admins/$(request.auth.uid)); }
+    match /admins/{uid} {
+      allow create: if request.auth != null && request.auth.uid == uid && request.auth.token.email == 'admin@capconcours.app' && request.resource.data.code == '1535C03784';
+    }
+    match /audit/{id} { allow read, create: if isAdmin(); }
+    match /publicSettings/{d} { allow read: if true; allow write: if isAdmin(); }
+    match /subscriptionRequests/{id} {
+      allow create: if request.resource.data.status == 'pending'
+        && request.resource.data.keys().hasOnly(['fullName','phone','offerId','transactionReference','status','createdAt'])
+        && request.resource.data.fullName is string && request.resource.data.fullName.size() < 120
+        && request.resource.data.phone is string && request.resource.data.phone.size() < 30
+        && request.resource.data.createdAt is string;
+      allow read, update, delete: if isAdmin();
+    }
+    match /users/{uid} { allow read: if isAdmin() || (request.auth != null && request.auth.uid == uid); allow write: if isAdmin(); }
+  }
 }
